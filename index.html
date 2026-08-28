@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySprint</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <nav>
+        <h1>StudySprint</h1>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Tasks</a>
+            <a href="#">Timer</a>
+        </div>
+    </nav>
+</header>
+<section class="welcome">
+    <h2>Welcome to StudySprint!</h2>
+    <p>Plan your study, track your tasks, and stay focused.</p>
+</section>
+<section class="dashboard">
+    <div class="stat-card">
+        <h3>Total Tasks</h3>
+        <p id="totalTask">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Completed</h3>
+        <p id="completedTask">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending</h3>
+        <p id="pendingTask">0</p>
+    </div>
+</section>
+<section class="add-task">
+    <h2>Add New Task</h2>
+
+    <form>
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+
+        <label for="task">Task</label>
+        <input type="text" id="task" placeholder="What do you need to study?">
+
+        <label for="due-date">Due Date</label>
+        <input type="date" id="due-date">
+
+        <label for="priority">Priority</label>
+        <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+    </form>
+</section>
+<section class="my-tasks">
+    <h2>My Tasks</h2>
+
+    <div class="task-list">
+
+        <section class="my-tasks">
+</section>
+
+    </div>
+</section>
+<section class="timer">
+    <h2>Study Timer</h2>
+
+    <div class="timer-display">
+        25:00
+    </div>
+
+    <div class="timer-buttons">
+        <button>Start</button>
+        <button>Pause</button>
+        <button>Reset</button>
+    </div>
+</section>
+<footer>
+    <p>© 2026 StudySprint. Keep learning, keep growing.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

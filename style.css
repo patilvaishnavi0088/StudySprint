@@ -1,0 +1,394 @@
+/* Basic page styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F4F7F5;
+    color: #1F2933;
+}
+
+/* Header */
+header {
+    background-color: #0F4C3A;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+/* Main content */
+main {
+    padding: 30px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #0F4C3A;
+}
+header h1 {
+    color: white;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #083C2E;
+    padding: 15px 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #A7D7C5;
+}
+/* Dashboard cards */
+.dashboard {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card h3 {
+    margin-top: 0;
+}
+
+.stat-card p {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+/* Add Task Section */
+.add-task {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.add-task h2 {
+    margin-top: 0;
+}
+
+.add-task input,
+.add-task select {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.add-task button {
+    background-color: #0F4C3A;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-task button:hover {
+    background-color: #083C2E;
+}
+/* My Tasks */
+.my-tasks {
+    margin-bottom: 30px;
+}
+
+.task-card {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.task-card h3 {
+    margin-top: 0;
+    color: #0F4C3A;
+}
+
+.task-card p {
+    margin: 8px 0;
+}
+
+.task-card button {
+    padding: 8px 14px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task-card button:first-of-type {
+    background-color: #0F4C3A;
+    color: white;
+}
+
+.task-card button:last-of-type {
+    background-color: #e5e7eb;
+}
+.task-card.completed {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+
+/* Final UI polish */
+
+body {
+    line-height: 1.6;
+}
+
+header {
+    padding: 25px 30px;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.stat-card,
+.add-task,
+.task-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover,
+.task-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Better form layout */
+
+.add-task form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.add-task input,
+.add-task select {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.add-task input {
+    flex: 1;
+    min-width: 180px;
+}
+
+.add-task select {
+    min-width: 130px;
+}
+
+.add-task button {
+    padding: 11px 20px;
+}
+/* Better task cards */
+
+.task-card {
+    border-left: 4px solid #0F4C3A;
+}
+
+.task-card h3 {
+    margin-bottom: 8px;
+}
+
+.task-card button {
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.task-card button:hover {
+    transform: translateY(-1px);
+    opacity: 0.9;
+}
+
+
+/* Study Timer */
+
+.timer {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.timer-display {
+    font-size: 48px;
+    font-weight: bold;
+    color: #0F4C3A;
+    margin: 15px 0 20px;
+    letter-spacing: 2px;
+}
+
+.timer-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.timer-buttons button {
+    background-color: #0F4C3A;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.timer-buttons button:hover {
+    background-color: #083C2E;
+}
+/* Dashboard polish */
+
+.stat-card {
+    text-align: center;
+    border-top: 4px solid #0F4C3A;
+}
+
+.stat-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.stat-card p {
+    color: #0F4C3A;
+}
+/* Header polish */
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin: 5px 0 0;
+    color: #D7EEE5;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        padding: 12px 20px;
+    }
+
+    nav a {
+        margin-right: 12px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .add-task form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .add-task input,
+    .add-task select,
+    .add-task button {
+        width: 100%;
+    }
+
+    .timer-display {
+        font-size: 40px;
+    }
+
+    .timer-buttons {
+        flex-wrap: wrap;
+    }
+}
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .add-task form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .add-task input,
+    .add-task select,
+    .add-task button {
+        margin: 5px 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .add-task form {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .add-task input,
+    .add-task select,
+    .add-task button {
+        width: 100%;
+        box-sizing: border-box;
+        margin: 5px 0;
+    }
+
+    .timer {
+        text-align: center;
+    }
+
+}
